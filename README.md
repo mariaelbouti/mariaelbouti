@@ -8,8 +8,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maria-elbouti-3ba13b330)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:mariaelbouti@gmail.com)
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat&color=orange&label=PROFILE+VIEWS)
-
 </div>
 
 <hr>
@@ -46,6 +44,7 @@ class Maria:
 
 - 🎓 Master's student in **Data Science & Artificial Intelligence** at the University of Laghouat.
 - 🚗 Built **LocalGeria**, a car rental application for Algeria (Java + Firebase), as my bachelor's graduation project.
+- 📄 Co-first author of a research paper on multimodal contrastive learning for chest radiograph classification (MIMIC-CXR).
 - 🧠 I enjoy building models for real problems: medical imaging, clinical text and anomaly detection.
 - ⚡ Currently exploring deep learning and GPU programming (CUDA).
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/maria-elbouti-3ba13b330) or at **mariaelbouti@gmail.com**.
@@ -54,6 +53,7 @@ class Maria:
 
 | Project | Description | Stack |
 |---|---|---|
+| **Multimodal Chest X-ray Classification** (research paper) | Domain-adapted PubMedBERT + fine-tuned ResNet50 aligned with contrastive learning (InfoNCE) for 14 CheXpert findings; 94.95% macro ROC-AUC on MIMIC-CXR | Python, PyTorch, Transformers |
 | **LocalGeria** | Car rental app: browsing, booking, appointments, pricing and management dashboards | Java, Firebase |
 | **Pneumonia Detection** | Chest X-ray classification comparing four CNN models | Python, CNN |
 | **Diabetes Detection** | Multi-layer perceptron for diabetes prediction | Python, MLP |
