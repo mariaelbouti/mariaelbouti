@@ -63,15 +63,6 @@ class Maria:
 | **Clinical Text Encoder** | PubMedBERT baseline and self-supervised MLM on radiology reports (MIMIC-CXR) | Python, Transformers |
 | **CUDA Tiling Lab** | Tiled GPU kernels benchmarked on a T4 GPU | CUDA |
 
-> 🔗 Add the repository link to each project once it is uploaded.
 
 <hr>
 
-<div align="center">
-
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=nord&hide_border=true" width="48%" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=nord&hide_border=true" width="48%" alt="Top languages"/>
-</a>
-
-</div>
